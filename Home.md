@@ -100,48 +100,6 @@ Welcome to the PMSM-Inverter-Design-PCB wiki!
 
 空间脉宽调制法，Space Vector Pulse Width Modulation (SVPWM)。这种技术可以控制三相逆变桥的六个IGBT元件瞬时开关的状态，产生特定的脉宽调制波，可以使电机获得理想圆形磁链轨迹，输出理想的正弦电流波形。
 <hr>
-  
-## 2使用的软件
-<p>The softwares used during design are Altium Designer, Code Composer Studio.</p>
-
-### 21Altium Designer
-    
-<p>Altium Designer (AD) is very helpful for drawing circuit diagrams. It could be got from https://www.altium.com/altium-designer.</p>
-
-#### AD的简单使用
-
-  - 原理图库的创建
-  - 常见原理图库的绘制
-  - 元件的复制，剪切，旋转及镜像
-  - 导线的绘制及导线的属性
-  - 非电气对象（辅助线，文字）的放置
-  - 元器件的位号编号
-  - 检查原理图库的正确性
-  - BOM物料表的导出
-    
-### 22Code Composer Studio
-
-<p>Code Composer Studio (CCS) is a software development tool for DSP. It could be got from https://www.ti.com/tool/CCSTUDIO.</p>
-
-#### CCS的简单使用
-
-<hr>
-
-## 3逆变器DSP控制部分
-
-### 31PWM信号驱动电路
-
-### 32检测电路
-
-### 33保护电路
-
-### 34电源
-
-<hr>
-
-## 4原理图绘制
-
-<hr>
 
 ## Reference:
 
